@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Très Joliee – mihalnice, lepidlá a kozmetika (DEMO)</title>
+  <meta name="description" content="Demo verzia e-shopu Très Joliee – mihalnice na predlžovanie, lepidlá, pinzety a kozmetika.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Ms+Madi&family=Cinzel:wght@400;500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="demo-bar">DEMO verzia – nákupy nie sú skutočné, nezadávajte svoje skutočné heslo.</div>
+  <div class="promo-bar" id="promo-bar"></div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <button class="icon-btn menu-toggle" id="menu-toggle" aria-label="Otvoriť menu" aria-expanded="false">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+
+      <a href="#/" class="logo" aria-label="Très Joliee – úvod">
+        <svg class="logo-heart" width="38" height="36" viewBox="0 0 320 300" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round">
+          <g transform="rotate(-10 160 150)">
+            <path d="M163 92 C157 60 133 37 101 41 C62 45 35 73 38 113 C41 168 104 214 158 266 C206 222 279 181 284 116 C287 77 268 48 239 43"/>
+            <path d="M233 51 C230 42 219 42 219 50 C219 57 227 60 233 66 C239 60 246 55 245 48 C244 41 236 43 233 51 Z" fill="currentColor" stroke="none"/>
+          </g>
+        </svg>
+        <span class="logo-text">Très Joliee<sup>®</sup></span>
+      </a>
+
+      <form class="search" id="search-form" role="search">
+        <label for="search-input" class="sr-only">Hľadať produkty</label>
+        <input id="search-input" type="search" placeholder="Hľadať mihalnice, lepidlá…" autocomplete="off">
+        <button type="submit" class="icon-btn" aria-label="Hľadať">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+        </button>
+      </form>
+
+      <div class="header-actions">
+        <a href="#/ucet" class="icon-btn" id="account-link" aria-label="Môj účet">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>
+          <span class="action-label" id="account-label">Prihlásiť</span>
+        </a>
+        <a href="#/kosik" class="icon-btn cart-link" aria-label="Košík">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="cart-count" id="cart-count">0</span>
+        </a>
+      </div>
+    </div>
+
+    <nav class="nav" id="nav" aria-label="Kategórie">
+      <div class="container nav-inner" id="nav-inner"></div>
+    </nav>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">Très Joliee<sup>®</sup></div>
+        <div class="tagline">
+          <span>BEAUTY</span>
+          <span class="tagline-line"><i></i><svg width="14" height="12" viewBox="0 0 20 18" aria-hidden="true"><path d="M10 4 C8 0 0 0 0 6 C0 11 6 14 10 18 C14 14 20 11 20 6 C20 0 12 0 10 4 Z" fill="currentColor"/></svg><i></i></span>
+          <span>LASHES</span>
+        </div>
+      </div>
+      <div>
+        <h3>Nákup</h3>
+        <ul>
+          <li><a href="#/doprava">Doprava a platba</a></li>
+          <li><a href="#/info/obchodne-podmienky">Obchodné podmienky</a></li>
+          <li><a href="#/info/reklamacie">Reklamačný poriadok</a></li>
+          <li><a href="#/info/odstupenie">Odstúpenie od zmluvy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Très Joliee</h3>
+        <ul>
+          <li><a href="#/o-nas">O nás</a></li>
+          <li><a href="#/kontakt">Kontakt</a></li>
+          <li><a href="#/info/ochrana-udajov">Ochrana osobných údajov</a></li>
+          <li><a href="#/info/cookies">Cookies</a></li>
+        </ul>
+      </div>
+      <div id="footer-contact"></div>
+    </div>
+    <div class="container footer-bottom">
+      <div class="pay-icons" aria-label="Spôsoby platby">
+        <span>VISA</span><span>Mastercard</span><span>Apple Pay</span><span>Google Pay</span><span>Packeta</span>
+      </div>
+      <p>© 2026 Très Joliee · DEMO verzia, všetky údaje sú fiktívne</p>
+    </div>
+  </footer>
+
+  <div class="cookie-bar" id="cookie-bar" hidden>
+    <p>Používame cookies, aby e-shop fungoval a aby sme ho mohli zlepšovať. <a href="#/info/cookies">Viac informácií</a></p>
+    <div class="cookie-actions">
+      <button class="btn btn-ghost" data-cookies="necessary">Len nevyhnutné</button>
+      <button class="btn" data-cookies="all">Prijať všetko</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="products.js"></script>
+  <script src="art.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
