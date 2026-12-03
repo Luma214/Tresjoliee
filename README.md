@@ -20,7 +20,9 @@ Demo verzia e-shopu s mihalnicami, lepidlami, pinzetami a kozmetikou.
 | `products.js` | **produkty, kategórie, akcie, doprava a firemné údaje** – tu sa upravuje obsah |
 | `art.js` | ilustrácie produktov a logo |
 | `app.js` | logika e-shopu |
-| `favicon.svg` | ikonka stránky |
+| `favicon.svg` | ikonka stránky (srdce z loga) |
+| `logo.svg` | logo Très Joliee (srdce nad názvom) |
+| `logo-siroke.svg` | široké logo do hlavičky |
 
 ## Zverejnenie
 Settings → Pages → Deploy from a branch → `main` / `(root)` → Save.

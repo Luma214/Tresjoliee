@@ -228,20 +228,22 @@
     return `
       <section class="hero">
         <div class="container hero-inner">
-          <div>
+          <div class="hero-text">
+            <span class="eyebrow">Beauty · Lashes</span>
             <h1>${esc(PROMO.heroTitle)}</h1>
             <p>${esc(PROMO.heroText)}</p>
             <div class="hero-actions">
               <a class="btn" href="#/kategoria/mihalnice">Nakúpiť mihalnice</a>
-              <a class="btn btn-ghost" href="#/kategoria/lepidla">Lepidlá</a>
+              <a class="btn btn-ghost" href="#/kategoria/lepidla">Lepidlá a prípravky</a>
             </div>
+            <ul class="hero-points"><li>Odoslanie do 24 h</li><li>Doprava zadarmo nad ${PROMO.freeShippingFrom} €</li><li>Vyskúšané v salóne</li></ul>
           </div>
-          <div class="hero-art">${heartLogo(380)}<span class="big-name">Très Joliee</span></div>
+          <div class="hero-art"><div class="hero-card"><img src="logo.svg" alt="Très Joliee – Beauty Lashes" width="420" height="320"></div></div>
         </div>
       </section>
 
       <section class="section container">
-        <div class="section-head"><h2>Kategórie</h2><p>Všetko pre krásne mihalnice na jednom mieste</p></div>
+        <div class="section-head"><div><span class="eyebrow">Sortiment</span><h2>Kategórie</h2></div><p>Všetko pre krásne mihalnice na jednom mieste</p></div>
         <div class="cat-grid">
           ${CATEGORIES.map((c) => `<a class="cat-tile" href="#/kategoria/${c.id}"><div class="art">${productArt(c.art)}</div><span>${esc(c.name)}</span></a>`).join('')}
         </div>
@@ -250,7 +252,7 @@
       <div class="strip">${esc(PROMO.strip)}</div>
 
       <section class="section container">
-        <div class="section-head"><h2>Najobľúbenejšie</h2><a href="#/kategoria/mihalnice">Zobraziť všetko</a></div>
+        <div class="section-head"><div><span class="eyebrow">Bestsellery</span><h2>Najobľúbenejšie</h2></div><a class="more" href="#/kategoria/mihalnice">Zobraziť všetko →</a></div>
         <div class="product-grid">${best.map(productCard).join('')}</div>
       </section>
 
@@ -264,14 +266,15 @@
       </section>
 
       ${news.length ? `<section class="section container" style="padding-top:0">
-        <div class="section-head"><h2>Novinky</h2></div>
+        <div class="section-head"><div><span class="eyebrow">Práve dorazilo</span><h2>Novinky</h2></div></div>
         <div class="product-grid">${news.map(productCard).join('')}</div>
       </section>` : ''}
 
       <section class="section container">
         <div class="about">
-          <div class="about-art">${heartLogo(260)}</div>
+          <div class="about-art">${heartLogo(220)}</div>
           <div>
+            <span class="eyebrow">Náš príbeh</span>
             <h2>O značke Très Joliee</h2>
             <p>Très Joliee vznikla z lásky k mihalniciam a make-upu. Za značkou stojí stylistka s dlhoročnou praxou v salóne, ktorá vyberá len produkty, s ktorými sama rada pracuje.</p>
             <p>Chceme, aby každá stylistka, začiatočníčka aj skúsená, našla všetko potrebné na jednom mieste.</p>
@@ -281,7 +284,7 @@
       </section>
 
       <section class="section container" style="padding-top:0">
-        <div class="section-head"><h2>Instagram</h2><p>Sledujte nás @tresjoliee</p></div>
+        <div class="section-head"><div><span class="eyebrow">@tresjoliee</span><h2>Instagram</h2></div><p>Inšpirácie a novinky zo salóna</p></div>
         <div class="insta">${ig.map((a) => `<a href="#/" aria-label="Príspevok na Instagrame (demo)">${productArt(a)}</a>`).join('')}</div>
       </section>
 
