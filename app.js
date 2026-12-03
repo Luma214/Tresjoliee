@@ -238,7 +238,7 @@
             </div>
             <ul class="hero-points"><li>Odoslanie do 24 h</li><li>Doprava zadarmo nad ${PROMO.freeShippingFrom} €</li><li>Vyskúšané v salóne</li></ul>
           </div>
-          <div class="hero-art"><div class="hero-card"><img src="logo.svg" alt="Très Joliee – Beauty Lashes" width="420" height="320"></div></div>
+          <div class="hero-art"><div class="hero-card"><img src="logo.svg?v=20261203b" alt="Très Joliee – Beauty Lashes" width="420" height="320"></div></div>
         </div>
       </section>
 
